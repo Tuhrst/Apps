@@ -1,0 +1,6 @@
+{
+  "name": "Caderno Diário",
+  "description": "Aplicativo de acompanhamento diário de estudos com checklist por matéria, anotações em Markdown, controle de progresso e anexos locais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

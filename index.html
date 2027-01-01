@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caderno Diário — Planejador de Estudos</title>
+    <meta
+      name="description"
+      content="Organize sua rotina de estudos diária com checklist por matéria, anotações em Markdown, registro de dúvidas, anexos locais e acompanhamento de progresso."
+    />
+    <meta property="og:title" content="Caderno Diário — Planejador de Estudos" />
+    <meta
+      property="og:description"
+      content="Organize sua rotina de estudos diária com checklist por matéria, anotações em Markdown, registro de dúvidas, anexos locais e acompanhamento de progresso."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('caderno-diario-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#0F172A] dark:bg-[#0B0F17] dark:text-[#F1F5F9] antialiased selection:bg-[#3B5BDB]/15 selection:text-[#3B5BDB] dark:selection:bg-[#6382FF]/25 dark:selection:text-[#A5B8FF]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
